@@ -4,10 +4,11 @@ MSc Computer Science (Applied Computing) student at **Universiti Malaya**, with 
 
 **Research interests:** machine learning for healthcare · explainable AI · LLM-based code analysis · computer vision for behaviour analysis
 
-## Products I built and ran solo
+## Portfolio projects
 
-- **[Greedy Motion](https://www.greedymotion.com) (2026):** AI video SaaS that turns a product brief into a storyboard, AI voiceover and music, and a rendered MP4. Next.js on Vercel, Fastify on Railway, Supabase, Cloudflare R2, and render workers on AWS ECS Fargate that scale to zero and fall back from Spot to On-Demand. The code is private, but I'm happy to walk through it.
-- **[PhotoPilot](https://photopilot.art) (2026):** AI photo editing app on [Google Play](https://play.google.com/store/apps/details?id=com.ramolabs.photopilot). React Native (Expo) and FastAPI on Gemini, with Play Integrity attestation, RevenueCat subscriptions and a daily AI spending cap. Deployed on Railway and Google Cloud Run.
+- **[Meet Nina AI](https://play.google.com/store/apps/details?id=app.meetnina.mobile) (2026):** AI companion for learning German, live on Google Play. React Native (Expo), an Express and TypeScript API, Supabase with pgvector retrieval, and Gemini for chat and live voice calls.
+- **[Greedy Motion](https://www.greedymotion.com) (2026):** AI video SaaS that turns a product brief into a storyboard, AI voiceover and music, and a rendered MP4. Next.js on Vercel, Fastify on Railway, Supabase, Cloudflare R2, and render workers on AWS ECS Fargate that scale to zero and fall back from Spot to On-Demand. [See the code and screenshots](https://github.com/OsamaCodes62/greedy-motion).
+- **[PhotoPilot](https://github.com/OsamaCodes62/photopilot) (2026):** AI photo editing app, released on Google Play and currently unpublished. React Native (Expo) and FastAPI on Gemini, with Play Integrity attestation, RevenueCat subscriptions and a daily AI spending cap. Deployed on Railway and Google Cloud Run.
 
 ## Highlights
 
